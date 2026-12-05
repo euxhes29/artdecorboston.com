@@ -220,6 +220,74 @@ const gallery = () => {
       thumb: "/images/microcement-58.png",
       full: "/images/microcement-58.png",
     },
+    {
+      thumb: "/images/microcement-59.jpeg",
+      full: "/images/microcement-59.jpeg",
+    },
+    {
+      thumb: "/images/microcement-60.jpeg",
+      full: "/images/microcement-60.jpeg",
+    },
+    {
+      thumb: "/images/microcement-61.jpeg",
+      full: "/images/microcement-61.jpeg",
+    },
+    {
+      thumb: "/images/microcement-62.jpeg",
+      full: "/images/microcement-62.jpeg",
+    },
+    {
+      thumb: "/images/microcement-63.jpeg",
+      full: "/images/microcement-63.jpeg",
+    },
+    {
+      thumb: "/images/microcement-64.jpeg",
+      full: "/images/microcement-64.jpeg",
+    },
+    {
+      thumb: "/images/microcement-65.jpeg",
+      full: "/images/microcement-65.jpeg",
+    },
+    {
+      thumb: "/images/microcement-66.jpeg",
+      full: "/images/microcement-66.jpeg",
+    },
+    {
+      thumb: "/images/microcement-67.jpeg",
+      full: "/images/microcement-67.jpeg",
+    },
+    {
+      thumb: "/images/microcement-68.jpeg",
+      full: "/images/microcement-68.jpeg",
+    },
+    {
+      thumb: "/images/microcement-69.jpeg",
+      full: "/images/microcement-69.jpeg",
+    },
+    {
+      thumb: "/images/microcement-70.jpeg",
+      full: "/images/microcement-70.jpeg",
+    },
+    {
+      thumb: "/images/microcement-71.jpeg",
+      full: "/images/microcement-71.jpeg",
+    },
+    {
+      thumb: "/images/microcement-72.jpeg",
+      full: "/images/microcement-72.jpeg",
+    },
+    {
+      thumb: "/images/microcement-73.jpeg",
+      full: "/images/microcement-73.jpeg",
+    },
+    {
+      thumb: "/images/microcement-74.jpeg",
+      full: "/images/microcement-74.jpeg",
+    },
+    {
+      thumb: "/images/microcement-75.jpeg",
+      full: "/images/microcement-75.jpeg",
+    },
 
     { thumb: "/images/gallery-1.jpg", full: "/images/gallery-1.jpg" },
     { thumb: "/images/gallery-2.jpg", full: "/images/gallery-2.jpg" },
