@@ -33,37 +33,13 @@ const servicesData = [
         thumb: "/images/image4.jpeg",
         full: "/images/image4.jpeg",
       },
-      {
-        title: "Microcement 6",
-        thumb: "/images/image5.jpeg",
-        full: "/images/image5.jpeg",
-      },
-      {
-        title: "Microcement 7",
-        thumb: "/images/image6.jpeg",
-        full: "/images/image6.jpeg",
-      },
-      {
-        title: "Microcement 8",
-        thumb: "/images/image7.jpeg",
-        full: "/images/image7.jpeg",
-      },
+
       {
         title: "Microcement 9",
         thumb: "/images/image8.jpeg",
         full: "/images/image8.jpeg",
       },
-      {
-        title: "Microcement 10",
-        thumb: "/images/image9.png",
-        full: "/images/image9.png",
-      },
 
-      {
-        title: "Microcement 12",
-        thumb: "/images/image11.jpeg",
-        full: "/images/image11.jpeg",
-      },
       {
         title: "Microcement 13",
         thumb: "/images/image12.png",
@@ -95,11 +71,7 @@ const servicesData = [
         thumb: "/images/image18.jpeg",
         full: "/images/image18.jpeg",
       },
-      {
-        title: "Microcement 20",
-        thumb: "/images/image19.jpeg",
-        full: "/images/image19.jpeg",
-      },
+
       {
         title: "Microcement 21",
         thumb: "/images/image20.jpeg",
@@ -135,11 +107,7 @@ const servicesData = [
         thumb: "/images/image26.jpeg",
         full: "/images/image26.jpeg",
       },
-      {
-        title: "Microcement 28",
-        thumb: "/images/image27.jpeg",
-        full: "/images/image27.jpeg",
-      },
+
       {
         title: "Microcement 29",
         thumb: "/images/image28.jpeg",
@@ -155,16 +123,7 @@ const servicesData = [
         thumb: "/images/image30.jpeg",
         full: "/images/image30.jpeg",
       },
-      {
-        title: "Microcement 32",
-        thumb: "/images/image31.jpeg",
-        full: "/images/image31.jpeg",
-      },
-      {
-        title: "Microcement 33",
-        thumb: "/images/image32.jpeg",
-        full: "/images/image32.jpeg",
-      },
+
       {
         title: "Microcement 34",
         thumb: "/images/image33.jpeg",
@@ -176,11 +135,6 @@ const servicesData = [
         full: "/images/image34.jpeg",
       },
 
-      {
-        title: "Microcement 37",
-        thumb: "/images/image36.jpeg",
-        full: "/images/image36.jpeg",
-      },
       {
         title: "Microcement 38",
         thumb: "/images/image37.jpeg",
@@ -232,21 +186,13 @@ const servicesData = [
         thumb: "/images/imitation-of-rocks-4.jpeg",
         full: "/images/imitation-of-rocks-4.jpeg",
       },
-      {
-        title: "Project 5",
-        thumb: "/images/imitation-of-rocks-1.jpeg",
-        full: "/images/imitation-of-rocks-1.jpeg",
-      },
+
       {
         title: "Project 6",
         thumb: "/images/imitation-of-rocks-5.jpeg",
         full: "/images/imitation-of-rocks-5.jpeg",
       },
-      {
-        title: "Project 7",
-        thumb: "/images/imitation-of-rocks-6.jpeg",
-        full: "/images/imitation-of-rocks-6.jpeg",
-      },
+
       {
         title: "Project 8",
         thumb: "/images/imitation-of-rocks-7.jpeg",
@@ -282,56 +228,7 @@ const servicesData = [
         thumb: "/images/imitation-of-rocks-13.jpeg",
         full: "/images/imitation-of-rocks-13.jpeg",
       },
-      {
-        title: "Project 15",
-        thumb: "/images/imitation-of-rocks-14.jpeg",
-        full: "/images/imitation-of-rocks-14.jpeg",
-      },
-      {
-        title: "Project 16",
-        thumb: "/images/imitation-of-rocks-15.jpeg",
-        full: "/images/imitation-of-rocks-15.jpeg",
-      },
-      {
-        title: "Project 17",
-        thumb: "/images/imitation-of-rocks-16.jpeg",
-        full: "/images/imitation-of-rocks-16.jpeg",
-      },
-      {
-        title: "Project 18",
-        thumb: "/images/imitation-of-rocks-17.jpeg",
-        full: "/images/imitation-of-rocks-17.jpeg",
-      },
-      {
-        title: "Project 19",
-        thumb: "/images/imitation-of-rocks-18.jpeg",
-        full: "/images/imitation-of-rocks-18.jpeg",
-      },
-      {
-        title: "Project 20",
-        thumb: "/images/imitation-of-rocks-19.jpeg",
-        full: "/images/imitation-of-rocks-19.jpeg",
-      },
-      {
-        title: "Project 21",
-        thumb: "/images/imitation-of-rocks-20.jpeg",
-        full: "/images/imitation-of-rocks-20.jpeg",
-      },
-      {
-        title: "Project 22",
-        thumb: "/images/imitation-of-rocks-21.jpeg",
-        full: "/images/imitation-of-rocks-21.jpeg",
-      },
-      {
-        title: "Project 23",
-        thumb: "/images/imitation-of-rocks-22.jpeg",
-        full: "/images/imitation-of-rocks-22.jpeg",
-      },
-      {
-        title: "Project 24",
-        thumb: "/images/imitation-of-rocks-23.jpeg",
-        full: "/images/imitation-of-rocks-23.jpeg",
-      },
+
       {
         title: "Project 25",
         thumb: "/images/imitation-of-rocks-25.jpeg",
@@ -382,11 +279,7 @@ const servicesData = [
         thumb: "/images/imitation-of-rocks-34.jpeg",
         full: "/images/imitation-of-rocks-34.jpeg",
       },
-      {
-        title: "Project 35",
-        thumb: "/images/imitation-of-rocks-35.jpeg",
-        full: "/images/imitation-of-rocks-35.jpeg",
-      },
+
       {
         title: "Project 36",
         thumb: "/images/imitation-of-rocks-36.jpeg",
@@ -644,11 +537,7 @@ const servicesData = [
         thumb: "/images/painting-5.jpeg",
         full: "/images/painting-5.jpeg",
       },
-      {
-        title: "Project 6",
-        thumb: "/images/painting-6.jpeg",
-        full: "/images/painting-6.jpeg",
-      },
+
       {
         title: "Project 7",
         thumb: "/images/painting-7.jpeg",

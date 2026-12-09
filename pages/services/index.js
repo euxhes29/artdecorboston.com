@@ -61,9 +61,6 @@ export default function Services() {
         subtitle="Delivering personalized interior and decor services tailored to your style and vision."
       ></Hero>
       <div className={styles.servicesContainer}>
-        <div className={styles.servicesTitle}>
-          <h2>What We Offer</h2>
-        </div>
         {/* Services Cards */}
         <div className={styles.servicesGrid}>
           {servicesData.map((service) => (

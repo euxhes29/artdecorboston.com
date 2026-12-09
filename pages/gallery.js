@@ -30,31 +30,12 @@ const gallery = () => {
       thumb: "/images/image4.jpeg",
       full: "/images/image4.jpeg",
     },
-    {
-      thumb: "/images/image5.jpeg",
-      full: "/images/image5.jpeg",
-    },
-    {
-      thumb: "/images/image6.jpeg",
-      full: "/images/image6.jpeg",
-    },
-    {
-      thumb: "/images/image7.jpeg",
-      full: "/images/image7.jpeg",
-    },
+
     {
       thumb: "/images/image8.jpeg",
       full: "/images/image8.jpeg",
     },
-    {
-      thumb: "/images/image9.png",
-      full: "/images/image9.png",
-    },
 
-    {
-      thumb: "/images/image11.jpeg",
-      full: "/images/image11.jpeg",
-    },
     {
       thumb: "/images/image12.png",
       full: "/images/image12.png",
@@ -80,10 +61,7 @@ const gallery = () => {
       thumb: "/images/image18.jpeg",
       full: "/images/image18.jpeg",
     },
-    {
-      thumb: "/images/image19.jpeg",
-      full: "/images/image19.jpeg",
-    },
+
     {
       thumb: "/images/image20.jpeg",
       full: "/images/image20.jpeg",
@@ -113,10 +91,6 @@ const gallery = () => {
       full: "/images/image26.jpeg",
     },
     {
-      thumb: "/images/image27.jpeg",
-      full: "/images/image27.jpeg",
-    },
-    {
       thumb: "/images/image28.jpeg",
       full: "/images/image28.jpeg",
     },
@@ -128,14 +102,7 @@ const gallery = () => {
       thumb: "/images/image30.jpeg",
       full: "/images/image30.jpeg",
     },
-    {
-      thumb: "/images/image31.jpeg",
-      full: "/images/image31.jpeg",
-    },
-    {
-      thumb: "/images/image32.jpeg",
-      full: "/images/image32.jpeg",
-    },
+
     {
       thumb: "/images/image33.jpeg",
       full: "/images/image33.jpeg",
@@ -144,10 +111,7 @@ const gallery = () => {
       thumb: "/images/image34.jpeg",
       full: "/images/image34.jpeg",
     },
-    {
-      thumb: "/images/image36.jpeg",
-      full: "/images/image36.jpeg",
-    },
+
     {
       thumb: "/images/image37.jpeg",
       full: "/images/image37.jpeg",
@@ -312,10 +276,7 @@ const gallery = () => {
       thumb: "/images/imitation-of-rocks-5.jpeg",
       full: "/images/imitation-of-rocks-5.jpeg",
     },
-    {
-      thumb: "/images/imitation-of-rocks-6.jpeg",
-      full: "/images/imitation-of-rocks-6.jpeg",
-    },
+
     {
       thumb: "/images/imitation-of-rocks-7.jpeg",
       full: "/images/imitation-of-rocks-7.jpeg",
@@ -368,10 +329,7 @@ const gallery = () => {
       thumb: "/images/imitation-of-rocks-34.jpeg",
       full: "/images/imitation-of-rocks-34.jpeg",
     },
-    {
-      thumb: "/images/imitation-of-rocks-35.jpeg",
-      full: "/images/imitation-of-rocks-35.jpeg",
-    },
+
     {
       thumb: "/images/imitation-of-rocks-36.jpeg",
       full: "/images/imitation-of-rocks-36.jpeg",
